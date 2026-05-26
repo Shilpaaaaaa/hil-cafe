@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HIL CAFE - Order your favorite items via QR code">
+    <title>HIL CAFE - Menu & Order</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="cafe-name">☕ HIL CAFE</h1>
+            <p class="tagline">Scan, Order, Enjoy!</p>
+        </div>
+    </header>
+
+    <!-- Menu Section -->
+    <main class="main-content">
+        <div class="container">
+            <section class="menu-section">
+                <h2 class="section-title">Our Menu</h2>
+                <div id="menu-items" class="menu-grid">
+                    <!-- Menu items will be dynamically loaded here -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Floating Cart Button -->
+    <button id="cart-btn" class="cart-btn" aria-label="View Cart">
+        🛒
+        <span id="cart-count" class="cart-count">0</span>
+    </button>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Your Order</h2>
+                <button id="close-modal" class="close-btn" aria-label="Close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="cart-items" class="cart-items">
+                    <!-- Cart items will be displayed here -->
+                </div>
+                <div id="empty-cart-message" class="empty-cart">
+                    <p>🛒 Your cart is empty</p>
+                    <p class="empty-cart-subtitle">Add some delicious items from our menu!</p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <div class="total-section">
+                    <span class="total-label">Total:</span>
+                    <span id="cart-total" class="total-amount">₹0</span>
+                </div>
+                <button id="send-order-btn" class="send-order-btn" disabled>
+                    📱 Send Order via WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 HIL CAFE. All rights reserved.</p>
+            <p class="footer-note">Scan QR code to order anytime!</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
